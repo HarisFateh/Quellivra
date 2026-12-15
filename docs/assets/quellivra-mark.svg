@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" role="img" aria-labelledby="title desc">
+  <title id="title">QUELLIVRA mark</title>
+  <desc id="desc">An abstract connected-orbit symbol representing technical knowledge and evidence.</desc>
+  <defs>
+    <linearGradient id="qg" x1="12" y1="10" x2="61" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#71E2CF"/>
+      <stop offset="1" stop-color="#D8B77D"/>
+    </linearGradient>
+  </defs>
+  <circle cx="34" cy="33" r="23" fill="none" stroke="url(#qg)" stroke-width="2.2"/>
+  <path d="M18 43.5 31.5 17 48 43.5 34 52 18 43.5Z" fill="none" stroke="#EAF1F6" stroke-opacity=".82" stroke-width="1.5"/>
+  <path d="M18 43.5 34 33 48 43.5M31.5 17 34 33 34 52" fill="none" stroke="#71E2CF" stroke-opacity=".8" stroke-width="1.4"/>
+  <path d="M43.5 48.5 58.5 62" fill="none" stroke="#D8B77D" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="31.5" cy="17" r="3" fill="#71E2CF"/>
+  <circle cx="18" cy="43.5" r="2.8" fill="#D8B77D"/>
+  <circle cx="48" cy="43.5" r="2.8" fill="#71E2CF"/>
+  <circle cx="34" cy="33" r="3.3" fill="#EAF1F6"/>
+</svg>
