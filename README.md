@@ -67,7 +67,7 @@ This repository was previously named **OpenPriorArt**. The public research ident
     git clone https://github.com/HarisFateh/openpriorart.git
     cd openpriorart
     python -m venv venv
-    # Windows: venv\\Scripts\\activate
+    # Windows: venv/Scripts/activate
     # Linux/macOS: source venv/bin/activate
     pip install -e ".[dev]"
 
