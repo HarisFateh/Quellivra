@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "OpenPriorArt: open, reproducible patent prior-art search"
+message: "If you use this software or research, please cite it as below."
+title: "QUELLIVRA: Global Innovation Intelligence (formerly OpenPriorArt)"
 type: software
 authors:
   - family-names: "Haris"
@@ -9,7 +9,10 @@ license: Apache-2.0
 repository-code: "https://github.com/HarisFateh/openpriorart"
 version: "0.1.0.dev0"
 keywords:
+  - innovation intelligence
   - patents
   - prior art
   - information retrieval
+  - multimodal search
+  - technical drawings
   - European Patent Office
