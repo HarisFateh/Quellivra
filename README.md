@@ -9,7 +9,7 @@ The project brings together source-preserving data engineering, multilingual sem
 
 > **Development status:** active research and early pilots. QUELLIVRA is not yet a comprehensive worldwide patent database or a production legal-information service. Features and interfaces may change.
 
-**Website:** [QUELLIVRA research website](https://harisfateh.github.io/quellivra/) — GitHub Pages deployment is being enabled.  
+**Website:** [QUELLIVRA research website](https://harisfateh.github.io/Quellivra/) — GitHub Pages deployment is active.  
 **Research roadmap:** [ROADMAP](research/ROADMAP.md) · [Global coverage plan](research/GLOBAL_COVERAGE_PLAN.md) · [Product strategy](research/PRODUCT_STRATEGY.md)
 
 ## Research snapshot
@@ -62,10 +62,10 @@ These are product directions at different maturity levels, not a statement that 
 
 ## Repository and installation
 
-This repository was previously named **OpenPriorArt**. The public research identity is transitioning to QUELLIVRA. To preserve reproducibility, the existing Python distribution, import package and command-line entry point remain named **openpriorart** during this first branding phase.
+This repository was previously named **OpenPriorArt**. The public research identity is now QUELLIVRA. To preserve reproducibility, the existing Python distribution, import package and command-line entry point remain named **openpriorart** during this first branding phase.
 
-    git clone https://github.com/HarisFateh/openpriorart.git
-    cd openpriorart
+    git clone https://github.com/HarisFateh/Quellivra.git
+    cd Quellivra
     python -m venv venv
     # Windows: venv/Scripts/activate
     # Linux/macOS: source venv/bin/activate
@@ -83,7 +83,7 @@ See the EPO [Bulk Data Distribution Service](https://publication-bdds.apps.epo.o
 | Folder | Kind | Content | Role |
 | --- | --- | --- | --- |
 | EPNWA1 | A1 | Application + search report (Euro-PCT A1s carry bibliography only) | Queries and labels |
-| EPNWA2 | A2 | Application without search report | Queries (labels come with the later A3) |
+| EPNWA2 | A2 | Application without search report | Queries (labels come with the later A3s) |
 | EPNWA3 | A3 | Search report published separately | Labels for earlier A2s |
 | EPNWB1 | B1 | Granted patent; cited references without categories | Corpus |
 
