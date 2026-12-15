@@ -5,12 +5,12 @@ build-backend = "hatchling.build"
 [project]
 name = "openpriorart"
 dynamic = ["version"]
-description = "Open, reproducible patent prior-art search and benchmark built on EPO data"
+description = "QUELLIVRA: evidence-led discovery across patents, scientific literature, technical drawings and innovation data"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
 authors = [{ name = "Muhammad Haris" }]
-keywords = ["patents", "prior art", "information retrieval", "EPO", "search"]
+keywords = ["innovation intelligence", "patents", "prior art", "semantic search", "multimodal retrieval", "technical drawings", "EPO"]
 classifiers = [
   "Programming Language :: Python :: 3",
   "Intended Audience :: Science/Research",
@@ -27,7 +27,7 @@ dev = ["pytest>=8.0", "ruff>=0.6"]
 openpriorart = "openpriorart.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/HarisFateh/openpriorart"
+Homepage = "https://harisfateh.github.io/quellivra/"
 Issues = "https://github.com/HarisFateh/openpriorart/issues"
 
 [tool.hatch.version]
