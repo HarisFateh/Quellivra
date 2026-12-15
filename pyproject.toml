@@ -27,8 +27,9 @@ dev = ["pytest>=8.0", "ruff>=0.6"]
 openpriorart = "openpriorart.cli:main"
 
 [project.urls]
-Homepage = "https://harisfateh.github.io/quellivra/"
-Issues = "https://github.com/HarisFateh/openpriorart/issues"
+Homepage = "https://harisfateh.github.io/Quellivra/"
+Repository = "https://github.com/HarisFateh/Quellivra"
+Issues = "https://github.com/HarisFateh/Quellivra/issues"
 
 [tool.hatch.version]
 path = "src/openpriorart/__init__.py"
